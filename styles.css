@@ -104,3 +104,21 @@ body {
     scale: 1;
   }
 }
+
+/*
+    Project: Pokémon Selector — The Element Wheel
+    File: styles.css
+    Description:
+        Handles the visual layout of the Pokémon wheel.
+        Includes animations, circular positioning of Pokémon images,
+        responsive layout rules, and dynamic styles for background changes.
+
+    Author: Arun Neupane (@arundada9000)
+    Repository: https://github.com/arundada9000/pokemon
+
+    Notes:
+        - Uses custom theme colors to match each Pokémon.
+        - Designed to be clean, responsive, and mobile-friendly.
+
+    Last Updated: 2025
+*/

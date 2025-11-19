@@ -42,3 +42,23 @@ function removeSelected() {
     img.classList.remove("selected-img");
   });
 }
+
+/*
+    Project: Pokémon Selector — The Element Wheel
+    File: script.js
+    Description:
+        Core interactivity logic for the Pokémon wheel.
+        - Plays Pokémon-specific sound on click
+        - Updates the main central image
+        - Applies a dynamic background color per Pokémon
+        - Handles audio instance reuse for smooth playback
+
+    Author: Arun Neupane (@arundada9000)
+    Repository: https://github.com/arundada9000/pokemon
+
+    Fair Use:
+        Pokémon images/names/sounds are property of Nintendo/Game Freak.
+        This project is for learning and fun — not commercial use.
+
+    Last Updated: 2025
+*/

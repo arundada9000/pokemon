@@ -6,9 +6,7 @@ It is a demonstration of **DOM manipulation, CSS transitions/animations, and dat
 
 ## 🚀 Live Demo
 
-[https://github.com/arundada9000]
-
----
+[arundada9000.github.io/pokemon/](arundada9000.github.io/pokemon/)
 
 ## ✨ Key Features
 
