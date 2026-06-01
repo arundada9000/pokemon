@@ -1,10 +1,10 @@
-# Pokémon Selector: The Element Wheel 🌀⚡
+﻿# Pokémon Selector: The Element Wheel ⚡
 
 This project is an interactive web application that displays a rotating selection of Pokémon. Users can click on any small Pokémon image to update the central display, change the background color of the page, and instantly play that Pokémon's unique sound clip.
 
 It is a demonstration of **DOM manipulation, CSS transitions/animations, and data attributes** for dynamic content loading, structured around a visually appealing circular layout.
 
-## 🚀 Live Demo
+##  Live Demo
 
 [arundada9000.github.io/pokemon/](arundada9000.github.io/pokemon/)
 
@@ -37,7 +37,7 @@ It is a demonstration of **DOM manipulation, CSS transitions/animations, and dat
 <img src="./assets/preview/mobile-preview2.png" alt="preview image">
 </p>
 
-## 🏗️ How It Works (Professional Breakdown)
+##  How It Works (Professional Breakdown)
 
 The professional operation of this project relies entirely on combining **HTML Data Attributes** with **JavaScript DOM manipulation** and **CSS math**.
 
@@ -88,7 +88,7 @@ When an image is clicked, the `img.addEventListener("click", ...)` function exec
 
 ---
 
-## 🛠️ Customization Guide
+##  Customization Guide
 
 You can easily add, remove, or modify the Pokémon in this project by editing only the index.html file.
 
@@ -121,7 +121,7 @@ To modify the look or sound of an existing Pokémon:
 
 ---
 
-## ⚙️ Project Setup
+## ⚙ Project Setup
 
 To run this project on your local machine:
 
@@ -153,7 +153,7 @@ cd pokemon
 
 ---
 
-## 🖋️ Attribution & Licensing
+##  Attribution & Licensing
 
 ### Created By
 
@@ -169,7 +169,7 @@ Coding should be fun! This project was built to bring back the nostalgia of sele
 
 ---
 
-## 🌐 Connect with Me
+##  Connect with Me
 
 I enjoy creating fun and educational web projects. Let's connect!
 
@@ -183,7 +183,7 @@ Any Platform my username is **_arundada9000_**
 
 ---
 
-### ⚠️ Fair Use & Asset Rights
+### ⚠ Fair Use & Asset Rights
 
 The code provided in this repository is free to use and modify for personal and non-commercial projects.
 
@@ -199,8 +199,13 @@ Channel Link : [https://youtube.com/@arundada9000](https://youtube.com/@arundada
 
 Tutorial Link : [https://youtu.be/](https://youtube.com/@arundada9000)
 
-<p align="center"> <i>© 2025 Arun Neupane — All rights reserved for original code structure and design.</i> </p>
+<p align="center"> <i>© 2025 Arun Neupane - All rights reserved for original code structure and design.</i> </p>
 
 <p align="center">
 <img src="./assets/preview/logo-circle.png" width="200" alt="logo code with ease">
 </p>
+---
+
+## License
+
+This project is for educational and personal learning purposes only. Commercial use, public deployment, or any revenue-generating use requires explicit written permission from the author. See [LICENSE](LICENSE) for details.
